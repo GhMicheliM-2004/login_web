@@ -31,7 +31,7 @@ Projeto desenvolvido como parte de um trabalho acadêmico na disciplina de Desen
 
 ## 👥 Integrantes
 
-Consulte o arquivo [`Integrantes.txt`](https://github.com/Maeda-Hiro/TrabalhoWeb01/blob/main/Integrantes.txt) para ver os membros responsáveis pelo desenvolvimento.
+Consulte o arquivo [`Integrantes.txt`](https://github.com/GhMicheliM-2004/login_web/blob/main/Integrantes.txt) para ver os membros responsáveis pelo desenvolvimento.
 
 ## 📌 Observações
 
